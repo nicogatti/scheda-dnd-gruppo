@@ -25,4 +25,4 @@ Quando esce una versione nuova l’app mostra un avviso: scegli **Aggiorna e ria
 
 ---
 
-Include materiale del System Reference Document 5.1 di Wizards of the Coast LLC, disponibile su dnd.wizards.com/it/resources/systems-reference-document, con licenza Creative Commons Attribuzione 4.0 Internazionale (creativecommons.org/licenses/by/4.0/legalcode.it). Progetto amatoriale, non affiliato a Wizards of the Coast.
+Include materiale del System Reference Document 5.1 di Wizards of the Coast LLC, disponibile su dnd.wizards.com/it/resources/systems-reference-document, con licenza Creative Commons Attribuzione 4.0 Internazionale (creativecommons.org/licenses/by/4.0/legalcode.it). La classe Blood Hunter è di Matthew Mercer, qui riassunta con parole nostre. Progetto amatoriale, non affiliato a Wizards of the Coast.
